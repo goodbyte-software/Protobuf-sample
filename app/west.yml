@@ -1,0 +1,13 @@
+manifest:
+  version: 1.2
+
+  projects:
+    - name: zephyr
+      description: zephyr
+      revision: v4.3.0
+      url: https://github.com/zephyrproject-rtos/zephyr
+      import:
+        path-prefix: deps
+
+  self:
+    path: app

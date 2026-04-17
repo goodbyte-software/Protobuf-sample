@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+enum InterfaceType {
+    INTERFACE_UNKNOWN = 0;
+    I2C = 1;
+    SPI = 2;
+    MODBUS = 3;
+}
+
+enum TestResult {
+    TEST_UNKNOWN = 0;
+    TEST_OK = 1;
+    TEST_FAIL = 2;
+    TEST_TIMEOUT = 3;
+}
+
+message InterfaceTestRequest {
+    uint32 request_id = 1;
+    string target_device = 2;
+    InterfaceType interface = 3;
+    uint32 test_timeout_ms = 4;
+}
+
+message InterfaceTestResponse {
+    uint32 request_id = 1;
+    string device = 2;
+    InterfaceType interface = 3;
+    TestResult result = 4;
+    string message = 5;
+}

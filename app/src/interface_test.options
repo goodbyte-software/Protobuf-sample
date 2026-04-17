@@ -1,0 +1,3 @@
+InterfaceTestRequest.target_device max_size:32 fixed_length:false
+InterfaceTestResponse.device max_size:32 fixed_length:false
+InterfaceTestResponse.message max_size:64 fixed_length:false
